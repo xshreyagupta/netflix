@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>From V3S TO Rishikesh?</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-left">
+      <div class="logo">From V3S to Rishikesh?</div>
+      <ul class="nav-links">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">TV Shows</a></li>
+        <li><a href="#">Movies</a></li>
+        <li><a href="#">New & Popular</a></li>
+        <li><a href="#">My List</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <div class="search-box">
+        <input type="text" placeholder="Search titles..." id="searchInput" />
+        <span class="search-icon">⌕</span>
+      </div>
+      <div class="avatar">U</div>
+    </div>
+  </nav>
+
+  <!-- HERO BANNER -->
+  <section class="hero" id="hero">
+    <div class="hero-video-bg">
+      <video autoplay muted loop playsinline id="heroVideo">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"/>
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">🔥 #HOT trending</div>
+      <h1 class="hero-title">Chapri<br/>Gang</h1>
+      <p class="hero-desc">When a group of friends discover wowww! wo log v3s and karkarduma se bhi bahar ja sakte.</p>
+      <div class="hero-meta">
+        <span class="match">100% Match</span>
+        <span class="year">2025-26</span>
+        <span class="rating">TV-18</span>
+        <span class="seasons">0 Seasons</span>
+      </div>
+      <div class="hero-btns">
+        <button class="btn-play" onclick="openModal(featuredShow)">▶ Play</button>
+        <button class="btn-info" onclick="openModal(featuredShow)">ℹ More Info</button>
+        <button class="btn-mylist" id="heroMyList">+ My List</button>
+      </div>
+    </div>
+    <div class="hero-rating-badge">TV-18</div>
+  </section>
+
+  <!-- CONTENT ROWS -->
+  <main class="content" id="mainContent">
+
+    <section class="row" id="trendingRow">
+      <h2 class="row-title"><span class="trending-tag">🔥</span> Trending Now</h2>
+      <div class="row-slider" id="trendingSlider"></div>
+    </section>
+
+    <section class="row" id="continueRow">
+      <h2 class="row-title">Continue Watching</h2>
+      <div class="row-slider" id="continueSlider"></div>
+    </section>
+
+    <section class="row" id="topPicksRow">
+      <h2 class="row-title">Four Dummmies</h2>
+      <div class="row-slider" id="topPicksSlider"></div>
+    </section>
+
+    <section class="row" id="newRow">
+      <h2 class="row-title">Our dynamics</h2>
+      <div class="row-slider" id="newSlider"></div>
+    </section>
+
+    
+
+  </main>
+
+  <!-- VIDEO MODAL -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+    <div class="modal" id="modal">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+
+      <div class="modal-video-wrap" id="modalVideoWrap">
+        <div class="modal-video-overlay" id="modalVideoOverlay">
+          <button class="modal-play-big" id="modalPlayBtn">▶</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-top">
+          <div class="modal-info">
+            <div class="modal-meta">
+              <span class="modal-match" id="modalMatch">97% Match</span>
+              <span class="modal-year" id="modalYear">2023</span>
+              <span class="modal-seasons" id="modalSeasons">2 Seasons</span>
+              <span class="modal-rating-badge" id="modalRating">TV-18</span>
+            </div>
+            <div class="modal-tags" id="modalTags"></div>
+            <p class="modal-desc" id="modalDesc"></p>
+          </div>
+          <div class="modal-actions">
+            <button class="modal-btn-play" id="modalBtnPlay">▶ Play</button>
+            <button class="modal-btn-list">+ My List</button>
+            <button class="modal-btn-like">👍</button>
+            <button class="modal-btn-share">↗</button>
+          </div>
+        </div>
+        <div class="modal-episodes" id="modalEpisodes"></div>
+        <div class="modal-more" id="modalMore">
+          <h3>More Like This</h3>
+          <div class="more-grid" id="moreGrid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEARCH OVERLAY -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-results" id="searchResults"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
